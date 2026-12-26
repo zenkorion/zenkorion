@@ -29,7 +29,6 @@
 | Description | Stack | Link | Workflow |
 | :--- | :--- | :---: | :--- |
 | Kernicon is an icon exploration and customization studio for designers and developers. | TypeScript, JavaScript HTML, CSS | [Live](https://kernicon.vercel.app) | Build With AI |
-| README Studio is a highly customizable GitHub profile README builder with live preview and automated workflows. | TypeScript, JavaScript HTML, CSS | [Live](https://rms-grp.vercel.app) | Build With AI |
 | ZovaTool - A lightning-fast, modern web platform featuring 400+ free productivity tools and calculators in one place. | TypeScript, JavaScript HTML, CSS | [Live](https://zovatool.lovable.app) | Build With AI |
 
 <div align="right">
